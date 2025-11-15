@@ -16,11 +16,11 @@ vim.g.colors_name = 'ayubleak'
 -- *nanoseconds* and such could be considered "production safe".
 package.loaded['ayubleak'] = nil
 
-local lush = require('lush')
 local ayugloom = require('ayugloom')
+local lush = require('lush')
 local ayubleak = lush.extends({ ayugloom }).with(function()
   return {
-    Normal { fg = ayugloom.Normal.fg }
+    Normal({ fg = ayugloom.Normal.fg }),
   }
 end)
 

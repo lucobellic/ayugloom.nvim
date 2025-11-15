@@ -3,6 +3,6 @@ local lush = require('lush')
 
 return lush(function()
   return {
-    UfoFoldedEllipsis({ fg = base.Normal.fg, bg = base.Visual.bg }),
+    UfoFoldedEllipsis({ fg = base.Comment.fg, bg = base.Visual.bg }),
   }
 end)

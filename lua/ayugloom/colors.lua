@@ -1,6 +1,9 @@
 local hsl = require('lush.hsl')
 
 local black = hsl('#0B0E14')
+-- local grey = hsl('#626A73')
+-- local grey = hsl('#7d8da0')
+local grey = hsl('#70809b')
 local white = hsl('#BFBDB6')
 local green = hsl('#AAD94C')
 local blue = hsl('#39BAE6')
@@ -40,8 +43,7 @@ return {
     markup = light_red,
     keyword = orange,
     special = light_yellow,
-    -- comment = hsl('#ACB6BF'), -- .alpha(0.55),
-    comment = hsl('#626A73'),
+    comment = grey,
     constant = magenta,
     operator = light_orange,
     namespace = light_green,
@@ -105,5 +107,5 @@ return {
   -- fg = hsl('#BFBDB6'),
   fg = hsl('#B3B1AD'),
   inactive = hsl('#1B2733'),
-  guide = hsl('#4D5566'),
+  guide = grey,
 }

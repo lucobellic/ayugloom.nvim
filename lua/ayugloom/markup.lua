@@ -1,6 +1,6 @@
 local base = require('ayugloom.base')
-local lush = require('lush')
 local hsl = require('lush.hsl')
+local lush = require('lush')
 
 local gradient = {
   hsl('#f4468f'),
@@ -27,21 +27,21 @@ local gradient = {
 return lush(function(injected_functions)
   local sym = injected_functions.sym
   return {
-    sym '@markup'                           { base.Special },
+    sym('@markup')({ base.Special }),
     -- sym '@markup.raw.block.markdown'        { base.Comment, italic = true },
-    sym '@markup.heading.1.markdown'        { fg = gradient[1] },
-    sym '@markup.heading.1.marker.markdown' { fg = gradient[1], italic = true },
-    sym '@markup.heading.2.markdown'        { fg = gradient[2] },
-    sym '@markup.heading.2.marker.markdown' { fg = gradient[2], italic = true },
-    sym '@markup.heading.3.markdown'        { fg = gradient[3] },
-    sym '@markup.heading.3.marker.markdown' { fg = gradient[3], italic = true },
-    sym '@markup.heading.4.markdown'        { fg = gradient[4] },
-    sym '@markup.heading.4.marker.markdown' { fg = gradient[4], italic = true },
-    sym '@markup.heading.5.markdown'        { fg = gradient[5] },
-    sym '@markup.heading.5.marker.markdown' { fg = gradient[5], italic = true },
-    sym '@markup.heading.6.markdown'        { fg = gradient[6] },
-    sym '@markup.heading.6.marker.markdown' { fg = gradient[6], italic = true },
-    sym '@markup.heading.7.markdown'        { fg = gradient[7] },
-    sym '@markup.heading.7.marker.markdown' { fg = gradient[7], italic = true },
+    sym('@markup.heading.1.markdown')({ fg = gradient[1] }),
+    sym('@markup.heading.1.marker.markdown')({ fg = gradient[1], italic = true }),
+    sym('@markup.heading.2.markdown')({ fg = gradient[2] }),
+    sym('@markup.heading.2.marker.markdown')({ fg = gradient[2], italic = true }),
+    sym('@markup.heading.3.markdown')({ fg = gradient[3] }),
+    sym('@markup.heading.3.marker.markdown')({ fg = gradient[3], italic = true }),
+    sym('@markup.heading.4.markdown')({ fg = gradient[4] }),
+    sym('@markup.heading.4.marker.markdown')({ fg = gradient[4], italic = true }),
+    sym('@markup.heading.5.markdown')({ fg = gradient[5] }),
+    sym('@markup.heading.5.marker.markdown')({ fg = gradient[5], italic = true }),
+    sym('@markup.heading.6.markdown')({ fg = gradient[6] }),
+    sym('@markup.heading.6.marker.markdown')({ fg = gradient[6], italic = true }),
+    sym('@markup.heading.7.markdown')({ fg = gradient[7] }),
+    sym('@markup.heading.7.marker.markdown')({ fg = gradient[7], italic = true }),
   }
 end)
