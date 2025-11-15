@@ -23,6 +23,7 @@ return lush.merge({
   require(plugins .. 'mcphub'),
   require(plugins .. 'mini'),
   require(plugins .. 'navbuddy'),
+  require(plugins .. 'neogit'),
   require(plugins .. 'neotest'),
   require(plugins .. 'neotree'),
   require(plugins .. 'noice'),
