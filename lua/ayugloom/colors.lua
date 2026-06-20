@@ -3,6 +3,8 @@ local hsl = require('lush.hsl')
 local black = hsl('#0B0E14')
 -- local grey = hsl('#626A73')
 -- local grey = hsl('#7d8da0')
+--hsl('#1B2733')
+local dark_grey = hsl('#273747')
 local grey = hsl('#70809b')
 local white = hsl('#BFBDB6')
 local green = hsl('#AAD94C')
@@ -21,6 +23,8 @@ local light_orange = orange.lighten(30)
 return {
   black = black,
   white = white,
+  dark_grey = dark_grey,
+  grey = grey,
   green = green,
   blue = blue,
   cyan = cyan,
@@ -106,6 +110,6 @@ return {
   line = hsl('#0D1018'),
   -- fg = hsl('#BFBDB6'),
   fg = hsl('#B3B1AD'),
-  inactive = hsl('#1B2733'),
+  inactive = dark_grey,
   guide = grey,
 }

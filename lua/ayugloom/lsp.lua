@@ -11,14 +11,14 @@ return lush(function(injected_functions)
 
     LspInlayHint({ fg = inlay_hint, bg = base.CursorLine.bg, italic = true }),
 
-    -- syn "@type.cpp"                { fg = c.syntax.entity   },
+    sym('@type.builtin')({ base.Type }),
     sym('@lsp.type.class')({ fg = c.syntax.entity }),
     sym('@lsp.typemod.class')({ fg = c.syntax.entity }),
     sym('@lsp.typemod.type')({ fg = c.syntax.entity }),
     sym('@lsp.type.struct')({ fg = c.syntax.entity }),
     sym('@lsp.type.decorator')({ fg = c.common.accent }),
     sym('@lsp.type.enum')({ fg = c.syntax.entity }),
-    sym('@lsp.type.enumMember')({ fg = c.syntax.constant }),
+    sym('@lsp.type.enumMember')({ base.Constant }),
 
     sym('@lsp.type.function')({ base.Function }),
     sym('@lsp.typemod.function')({ base.Function }),
@@ -30,8 +30,8 @@ return lush(function(injected_functions)
 
     --  sym                     "@lsp.type.interface" {},
     sym('@lsp.type.macro')({ base.PreProc }),
-    sym('@lsp.mod.globalScope')({ base.PreProc }),
-    sym('@lsp.mod.global')({ base.PreProc }),
+    -- sym('@lsp.mod.globalScope')({ bold = true }),
+    -- sym('@lsp.mod.global')({ bold = true }),
 
     sym('@lsp.type.namespace')({ fg = c.syntax.namespace }),
     sym('@lsp.typemod.namespace')({ fg = c.syntax.namespace }),
@@ -45,7 +45,7 @@ return lush(function(injected_functions)
 
     -- sym "@lsp.type.type"          {},
     sym('@lsp.type.parameter')({ fg = c.syntax.parameter }),
-    sym('@lsp.type.typeParameter')({ fg = c.syntax.parameter }),
+    sym('@lsp.type.typeParameter')({ base.Type }),
     sym('@lsp.typemod.parameter')({ fg = c.syntax.parameter }),
 
     sym('@lsp.type.variable')({ fg = c.fg }),
@@ -55,6 +55,7 @@ return lush(function(injected_functions)
     sym('@lsp.typemod.variable.static')({ italic = true }),
     sym('@lsp.typemod.const')({ italic = true }),
     sym('@variable')({ fg = c.fg }),
+    sym('@variable.builtin')({ base.Identifier }),
     sym('@variable.builtin.python')({ base.Identifier }),
 
     sym('@text')({ fg = c.syntax.string }),
@@ -113,6 +114,8 @@ return lush(function(injected_functions)
     sym('@tag')({ fg = c.syntax.tag }),
 
     sym('@keyword.doxygen')({ fg = c.light_green }),
+    sym('@keyword.jsdoc')({ fg = c.light_green }),
     sym('@variable.parameter.doxygen')({ fg = c.syntax.parameter }),
+    sym('@variable.parameter.jsdoc')({ fg = c.syntax.parameter }),
   }
 end)

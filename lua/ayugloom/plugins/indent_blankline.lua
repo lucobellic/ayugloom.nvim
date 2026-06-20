@@ -1,7 +1,8 @@
+local colors = require('ayugloom.colors')
 local lush = require('lush')
 
 return lush(function()
   return {
-    IndentBlankLineChar({ fg = lush.hsl('#273747') }),
+    IndentBlankLineChar({ fg = colors.dark_grey }),
   }
 end)

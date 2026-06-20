@@ -55,7 +55,7 @@ local theme = lush(function(injected_functions)
     -- TermCursor   { }, -- Cursor in a focused terminal
     -- TermCursorNC { }, -- Cursor in an unfocused terminal
     ErrorMsg({ fg = c.common.error }), -- Error messages on the command line
-    Folded({ fg = c.guide.darken(20) }), -- Line used for closed folds
+    Folded({ fg = c.dark_grey, bg = 'None' }), -- Line used for closed folds
     FoldColumn({ Folded }), -- 'foldcolumn'
     SignColumn({ Folded }), -- Column where |signs| are displayed
     IncSearch({ fg = c.bg, bg = c.vcs.modified }), -- 'incsearch' highlighting; also used for the text replaced with ":s///c"
@@ -101,6 +101,7 @@ local theme = lush(function(injected_functions)
     -- Uncomment and edit if you want more specific syntax highlighting.
 
     Comment({ fg = c.syntax.comment }), -- Any comment
+    ComplHint({ fg = c.syntax.comment, italic = true }), -- Completion hint
 
     Constant({ fg = c.syntax.constant }), -- (*) Any constant
     String({ fg = c.syntax.string }), --   A string constant: "this is a string"
@@ -202,7 +203,7 @@ local theme = lush(function(injected_functions)
 
     -- Floating windows
     FloatBorder({ fg = c.inactive.lighten(20) }), -- Border of floating windows.
-    FloatTitle({ fg = Normal.bg, bg = Title.fg, italic = true }), -- Border of floating windows.
+    FloatTitle({ fg = Normal.bg, bg = Title.fg, bold = true }), -- Border of floating windows.
 
     WinBar({ Normal }),
     WinBarNC({ WinBar }),

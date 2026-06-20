@@ -4,7 +4,7 @@ local lush = require('lush')
 return lush(
   function()
     return {
-      DiffviewDiffDelete({ base.Comment }),
+      DiffviewDiffDelete({ base.DiffDelete }),
       DiffviewDiffAddAsDelete({ base.DiffDelete }),
       DiffviewFolderSign({ base.Directory }),
     }

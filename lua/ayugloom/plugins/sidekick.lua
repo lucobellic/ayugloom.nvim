@@ -6,8 +6,8 @@ return lush(
   function()
     return {
       SidekickDiffContext({ bg = 'NONE', fg = 'NONE', italic = true }),
-      SidekickDiffDelete({ base.DiffDelete }),
-      SidekickDiffAdd({ base.DiffAdd }),
+      SidekickDiffDelete({ bg = base.DiffDelete.bg, strikethrough = true }),
+      SidekickDiffAdd({ fg = c.syntax.comment, italic = true }),
       SidekickDiffChange({ base.DiffChange }),
       SidekickSign({ fg = c.green }),
     }

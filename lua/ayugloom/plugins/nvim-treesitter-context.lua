@@ -5,6 +5,6 @@ return lush(function()
   return {
     -- TreesitterContext({ italic = true }),
     TreesitterContextLineNumber({ base.LineNr }),
-    TreesitterContextSeparator({ base.FloatBorder }),
+    TreesitterContextSeparator({ base.WinSeparator }),
   }
 end)
