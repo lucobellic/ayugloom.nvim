@@ -12,11 +12,11 @@ return lush.merge({
   require(plugins .. 'dropbar'),
   require(plugins .. 'edgy-group'),
   require(plugins .. 'flash'),
-  require(plugins .. 'vim-floaterm'),
   require(plugins .. 'gitsigns'),
   require(plugins .. 'hop'),
   require(plugins .. 'illuminate'),
   require(plugins .. 'indent_blankline'),
+  require(plugins .. 'layout'),
   require(plugins .. 'lspconfig'),
   require(plugins .. 'lspsaga'),
   require(plugins .. 'lualine'),
@@ -39,4 +39,5 @@ return lush.merge({
   require(plugins .. 'todo-trouble'),
   require(plugins .. 'treesitter.all'),
   require(plugins .. 'ufo'),
+  require(plugins .. 'vim-floaterm'),
 })
