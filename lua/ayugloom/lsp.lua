@@ -115,6 +115,8 @@ return lush(function(injected_functions)
 
     sym('@keyword.doxygen')({ fg = c.light_green }),
     sym('@keyword.jsdoc')({ fg = c.light_green }),
+    sym('@keyword.luadoc')({ fg = c.light_green }),
+    sym('@keyword.return.luadoc')({ fg = c.light_green }),
     sym('@variable.parameter.doxygen')({ fg = c.syntax.parameter }),
     sym('@variable.parameter.jsdoc')({ fg = c.syntax.parameter }),
   }
