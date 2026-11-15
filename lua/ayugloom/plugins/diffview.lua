@@ -5,6 +5,7 @@ return lush(
   function()
     return {
       DiffviewDiffDelete({ base.DiffDelete }),
+      DiffviewDiffDeleteDim({ base.DiffDelete }),
       DiffviewDiffAddAsDelete({ base.DiffDelete }),
       DiffviewFolderSign({ base.Directory }),
     }
