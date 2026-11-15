@@ -12,6 +12,7 @@ return lush.merge({
   require(plugins .. 'dropbar'),
   require(plugins .. 'edgy-group'),
   require(plugins .. 'flash'),
+  require(plugins .. 'gitanuki'),
   require(plugins .. 'gitsigns'),
   require(plugins .. 'hop'),
   require(plugins .. 'illuminate'),
