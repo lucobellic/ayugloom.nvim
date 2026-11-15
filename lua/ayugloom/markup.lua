@@ -5,12 +5,12 @@ local lush = require('lush')
 local darken = 90
 
 local gradient = {
+  colors.magenta,
   colors.light_blue,
   colors.light_green,
+  colors.light_yellow,
   colors.light_orange,
   colors.light_red,
-  colors.magenta,
-  colors.light_yellow,
   colors.cyan,
 }
 
