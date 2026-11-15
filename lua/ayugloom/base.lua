@@ -66,7 +66,7 @@ local theme = lush(function(injected_functions)
     -- MsgArea      { }, -- Area for messages and cmdline
     MsgSeparator({ Normal }), -- Separator for scrolled messages, `msgsep` flag of 'display'
     MoreMsg({ ModeMsg }), -- |more-prompt|
-    NonText({ fg = c.guide }), -- '@' at the end of the window, characters from 'showbreak' and other characters that do not really exist in the text (e.g., ">" displayed when a double-wide character doesn't fit at the end of the line). See also |hl-EndOfBuffer|.
+    NonText({ fg = c.inactive  }), -- '@' at the end of the window, characters from 'showbreak' and other characters that do not really exist in the text (e.g., ">" displayed when a double-wide character doesn't fit at the end of the line). See also |hl-EndOfBuffer|.
 
     Pmenu({ Normal }), -- Popup menu: Normal item.
     PmenuSel({ bg = c.selection }), -- Popup menu: Selected item.
