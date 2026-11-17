@@ -16,6 +16,7 @@ return lush.merge({
   require(plugins .. 'gitsigns'),
   require(plugins .. 'hop'),
   require(plugins .. 'illuminate'),
+  require(plugins .. 'incline'),
   require(plugins .. 'indent_blankline'),
   require(plugins .. 'layout'),
   require(plugins .. 'lspconfig'),
