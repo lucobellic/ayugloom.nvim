@@ -10,6 +10,8 @@ return lush(
 
       BlinkCmpMenuBorder({ base.FloatBorder }),
       BlinkCmpDocBorder({ base.FloatBorder }),
+      -- Blink links ghost text to NonText, which is too dim to read
+      BlinkCmpGhostText({ fg = c.guide }),
 
       BlinkCmpKindField({ reverse = true, base.Property }),
       BlinkCmpKindProperty({ reverse = true, base.Property }),
